@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-multipart
+jinja2
+numpy
+opencv-python-headless
+torch
+pygame
+requests
