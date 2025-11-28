@@ -8,3 +8,4 @@ opencv-python-headless
 torch
 pygame
 requests
+ultralytics
